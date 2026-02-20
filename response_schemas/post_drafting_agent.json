@@ -1,0 +1,42 @@
+{
+  "agent_name": "Post Drafting Agent",
+  "agent_id": "6998d1484657541456743c53",
+  "description": "Generates personalized daily X/Twitter post drafts based on the feed analysis, user's voice preferences, and growth goals. Produces multiple post variations optimized for engagement.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "drafts": [
+      {
+        "post_text": "string",
+        "format_type": "string",
+        "hook_style": "string",
+        "tone": "string",
+        "character_count": "number",
+        "why_it_works": "string",
+        "best_posting_time": "string"
+      }
+    ],
+    "general_tips": ["string"],
+    "content_calendar_suggestion": "string"
+  },
+  "example_response": {
+    "drafts": [
+      {
+        "post_text": "Most people think AI will replace developers.\n\nThe truth? It already has -- for the ones who refused to learn prompting.\n\nHere's the real skill gap nobody talks about:",
+        "format_type": "Thread starter",
+        "hook_style": "Contrarian / Pattern interrupt",
+        "tone": "Educational with edge",
+        "character_count": 198,
+        "why_it_works": "Combines the contrarian hook style that drove 2x engagement with the educational AI topic that has 35% share of top posts",
+        "best_posting_time": "Tuesday 9:00 AM EST"
+      }
+    ],
+    "general_tips": [
+      "End tweets with a question to boost reply rate",
+      "Use line breaks for readability -- no wall of text",
+      "Quote-tweet your own threads 4 hours later for extra reach"
+    ],
+    "content_calendar_suggestion": "Monday: Educational thread, Wednesday: Single contrarian take, Friday: Engagement/poll post, Weekend: Personal story or behind-the-scenes"
+  }
+}

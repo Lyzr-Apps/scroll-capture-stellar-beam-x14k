@@ -1,0 +1,78 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User's Captured Posts / Preferences",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "feed_analyzer_agent",
+        "type": "Agent",
+        "label": "Feed Analyzer Agent",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "post_drafting_agent",
+        "type": "Agent",
+        "label": "Post Drafting Agent",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Generated Post Drafts",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "feed_analyzer_agent"
+      },
+      {
+        "source": "feed_analyzer_agent",
+        "target": "post_drafting_agent"
+      },
+      {
+        "source": "post_drafting_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "node_id": "feed_analyzer_agent",
+      "agent_id": "6998d1474657541456743c51",
+      "name": "Feed Analyzer Agent",
+      "description": "Analyzes the user's captured post library to identify engagement patterns, trending topics, effective hooks, content formats, and tone patterns that drive high engagement. Produces a structured content strategy brief.",
+      "role": "Content Strategy Analyst",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "capabilities": {
+        "voice": false,
+        "image_output": false,
+        "file_output": false
+      }
+    },
+    {
+      "node_id": "post_drafting_agent",
+      "agent_id": "6998d1484657541456743c53",
+      "name": "Post Drafting Agent",
+      "description": "Generates personalized daily X/Twitter post drafts based on the feed analysis, user's voice preferences, and growth goals. Produces multiple post variations optimized for engagement.",
+      "role": "Social Media Content Creator",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.7,
+      "top_p": 1,
+      "capabilities": {
+        "voice": false,
+        "image_output": false,
+        "file_output": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "agent_name": "Post Drafting Agent",
+  "agent_id": "6998d1484657541456743c53",
+  "description": "Generates personalized daily X/Twitter post drafts based on the feed analysis, user's voice preferences, and growth goals. Produces multiple post variations optimized for engagement.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "drafts": [
+      {
+        "post_text": "string",
+        "format_type": "string",
+        "hook_style": "string",
+        "tone": "string",
+        "character_count": "number",
+        "why_it_works": "string",
+        "best_posting_time": "string"
+      }
+    ],
+    "general_tips": [
+      "string"
+    ],
+    "content_calendar_suggestion": "string"
+  },
+  "example_response": {
+    "drafts": [
+      {
+        "post_text": "sample string",
+        "format_type": "sample string",
+        "hook_style": "sample string",
+        "tone": "sample string",
+        "character_count": 0,
+        "why_it_works": "sample string",
+        "best_posting_time": "sample string"
+      }
+    ],
+    "general_tips": [
+      "sample string"
+    ],
+    "content_calendar_suggestion": "sample string"
+  }
+}

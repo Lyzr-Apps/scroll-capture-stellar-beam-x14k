@@ -1,0 +1,90 @@
+{
+  "agent_name": "Feed Analyzer Agent",
+  "agent_id": "6998d1474657541456743c51",
+  "description": "Analyzes the user's captured post library to identify engagement patterns, trending topics, effective hooks, content formats, and tone patterns that drive high engagement. Produces a structured content strategy brief.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "overall_summary": "string",
+    "top_topics": [
+      {
+        "topic": "string",
+        "frequency": "string",
+        "avg_engagement": "string"
+      }
+    ],
+    "effective_hooks": [
+      {
+        "hook_text": "string",
+        "hook_type": "string",
+        "effectiveness": "string"
+      }
+    ],
+    "content_formats": [
+      {
+        "format": "string",
+        "performance": "string",
+        "recommendation": "string"
+      }
+    ],
+    "tone_analysis": [
+      {
+        "tone": "string",
+        "engagement_level": "string",
+        "examples": "string"
+      }
+    ],
+    "posting_recommendations": [
+      {
+        "recommendation": "string",
+        "rationale": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "overall_summary": "sample string",
+    "top_topics": [
+      {
+        "topic": "sample string",
+        "frequency": "sample string",
+        "avg_engagement": "sample string"
+      }
+    ],
+    "effective_hooks": [
+      {
+        "hook_text": "sample string",
+        "hook_type": "sample string",
+        "effectiveness": "sample string"
+      }
+    ],
+    "content_formats": [
+      {
+        "format": "sample string",
+        "performance": "sample string",
+        "recommendation": "sample string"
+      }
+    ],
+    "tone_analysis": [
+      {
+        "tone": "sample string",
+        "engagement_level": "sample string",
+        "examples": "sample string"
+      }
+    ],
+    "posting_recommendations": [
+      {
+        "recommendation": "sample string",
+        "rationale": "sample string"
+      }
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

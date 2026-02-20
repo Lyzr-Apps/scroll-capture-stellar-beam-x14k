@@ -1,0 +1,82 @@
+{
+  "agent_name": "Feed Analyzer Agent",
+  "agent_id": "6998d1474657541456743c51",
+  "description": "Analyzes the user's captured post library to identify engagement patterns, trending topics, effective hooks, content formats, and tone patterns that drive high engagement. Produces a structured content strategy brief.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "overall_summary": "string",
+    "top_topics": [
+      {
+        "topic": "string",
+        "frequency": "string",
+        "avg_engagement": "string"
+      }
+    ],
+    "effective_hooks": [
+      {
+        "hook_text": "string",
+        "hook_type": "string",
+        "effectiveness": "string"
+      }
+    ],
+    "content_formats": [
+      {
+        "format": "string",
+        "performance": "string",
+        "recommendation": "string"
+      }
+    ],
+    "tone_analysis": [
+      {
+        "tone": "string",
+        "engagement_level": "string",
+        "examples": "string"
+      }
+    ],
+    "posting_recommendations": [
+      {
+        "recommendation": "string",
+        "rationale": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "overall_summary": "Your feed shows strongest engagement with educational AI content and contrarian takes. Threads outperform single tweets by 3x in engagement.",
+    "top_topics": [
+      {
+        "topic": "AI/Machine Learning",
+        "frequency": "35% of posts",
+        "avg_engagement": "1,200 likes avg"
+      }
+    ],
+    "effective_hooks": [
+      {
+        "hook_text": "Most people get this wrong about...",
+        "hook_type": "Contrarian",
+        "effectiveness": "High - 2x avg engagement"
+      }
+    ],
+    "content_formats": [
+      {
+        "format": "Thread (3-5 tweets)",
+        "performance": "Highest engagement, 3x single tweets",
+        "recommendation": "Post 2-3 threads per week"
+      }
+    ],
+    "tone_analysis": [
+      {
+        "tone": "Educational with humor",
+        "engagement_level": "Highest",
+        "examples": "Posts combining technical insights with relatable analogies"
+      }
+    ],
+    "posting_recommendations": [
+      {
+        "recommendation": "Post threads between 8-10 AM EST on weekdays",
+        "rationale": "Top 5 performing posts were all published in this window"
+      }
+    ]
+  }
+}
